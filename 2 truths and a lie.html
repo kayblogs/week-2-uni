@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2 truths and 1 lie</title>
+
+    <style>
+        body{
+            background-color: lightpink;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .active{
+            padding: 20px;
+            background-color: rgb(110, 75, 144);
+            color: rgb(42, 31, 31);
+        }
+        nav ul li{
+            display: inline-block;
+            text-decoration: none;
+            padding: 50px;
+            margin: 50px;
+        }
+        nav li a{
+            text-decoration: none;
+        }
+        table, td, th {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        table {
+            width: 200px;
+            margin-left:auto;
+            margin-right: auto;
+        }
+        th{
+            color: rgb(178, 52, 81);
+        }
+        h2 {
+            text-align: center;
+            color: darkred;
+        }
+        .timetable {
+            width: 80%;
+            border-collapse: collapse;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .timetable th, .timetable td{
+            border: 1px solid #ccc;
+            height: 60px;
+            width: 12.5%;
+            vertical-align: middle;
+            padding: 8px;
+        }
+        .cosc001w {
+            background-color: rgb(102, 219, 106);
+            color: white;
+        }
+        .cosc001w.tutorial {
+            background-color: rgba(102, 219, 106, 0.5);
+            color: black;
+        }
+        .cosc011w {
+            background-color: rgb(119, 190, 248);
+            color: white;
+        }
+        .cosc011w.tutorial {
+            background-color: rgba(119, 190, 248, 0.5);
+            color: black;
+        }
+        .mmcs007w {
+            background-color: rgb(219, 167, 88);
+            color: white;
+        }
+        .mmcs007w.tutorial {
+            background-color: rgba(219, 167, 88, 0.5);
+            color: black;
+        }
+        .lunch {
+            background-color: rgba(254, 241, 101, 0.667);
+            color: white;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .free-day {
+            background-color: rgba(133, 171, 184, 0.8);
+            color: #555;
+            font-style: italic;
+        }
+        #email {
+            color: #2c3e50;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }   
+
+        #phone {
+            color: #16a085;
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+        .statements-list{
+            list-style-type: square;
+            padding-left: 20px;
+            color: #6a2451d1; /* orange text */
+            font-size: 1.1rem;
+        }
+
+        
+
+
+    
+    </style>
+    </head>
+    <body>
+    <nav>
+        <ul>
+            <li><a href="#">Week 1</a></li>
+            <li><a href="#" class="active">Week 2</a></li>
+            <li><a href="#">Week 3</a></li>
+            <li><a href="#">Week 4</a></li>
+            <li><a href="#">Week 5</a></li>
+        </ul>
+
+    </nav>
+    <h2>My Two Truths and a Lie - Game results</h2>
+        <p>
+            This game is about two truths and a lie
+        </p>
+   
+        <ol class="game">
+            <li>I was a competitive swimmer</li>
+            <li>I'm an only child</li>
+            <li>I love chapman</li>
+        </ol>      
+    
+
+    <table class="results-table">
+        <thead>
+        <tr>
+            <th>Statement</th>
+            <th>True Votes</th>
+            <th>False Votes</th>
+            <th>Actual Answers</th>
+        </tr>
+        </thead>
+    <tbody>
+        <tr>
+            <td>I was a competitive swimmer</td>
+            <td>5</td>
+            <td>0</td>
+            <td>True</td>
+        </tr>
+        <tr>
+            <td>I'm an only child</td>
+            <td>1</td>
+            <td>4</td>
+            <td>False</td>
+        </tr>
+        <tr>
+            <td>I love chapman</td>
+            <td>4</td>
+            <td>1</td>
+            <td>True</td>
+        </tr>
+    </tbody>
+    </table>
+    <h2>My Timetable</h2>
+
+    <table class="timetable">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>9-11am</th>
+            <td class="cosc001w lecture">COSC001W Lecture</td>
+            <td class="free-day" rowspan="5">Free Day</td>
+            <td class="cosc011w tutorial">COSC011W Tutorial</td>
+            <td class="mmcs007w lecture">MMCS007W Lecture</td>
+            <td class="cosc011w lecture">COSC011W Lecture</td>
+        </tr>
+        <tr>
+            <th>11am-1pm</th>
+            <td class="mmcs007w tutorial">MMCS007W Tutorial</td>
+            <!-- Tuesday free continues -->
+            <td class="cosc001w lecture">COSC001W Lecture</td>
+            <td class="cosc001w tutorial">COSC001W Tutorial</td>
+            <td class="mmcs007w lecture">MMCS007W Lecture</td>
+        </tr>
+        <tr>
+            <th>1-2pm</th>
+            <td class="lunch" colspan="5">Lunch Break</td>
+            <!-- No Friday lunch cell; included in colspan -->
+        </tr>
+        <tr>
+            <th>2-4pm</th>
+            <td class="cosc011w tutorial">COSC011W Tutorial</td>
+            <!-- Tuesday free continues -->
+            <td class="free-day" rowspan="2">Free Afternoon</td>
+            <td class="mmcs007w tutorial">MMCS007W Tutorial</td>
+            <td class="cosc001w lecture">COSC001W Lecture</td>
+        </tr>
+        <tr>
+            <th>4-6pm</th>
+            <td class="free-day">Free Slot</td>
+            <!-- Tuesday free continues -->
+            <!-- Wednesday free continues -->
+            <td class="cosc011w lecture">COSC011W Lecture</td>
+            <td class="free-day">Free Slot</td>
+        </tr>
+      </tbody>
+    </table>
+    <h2>Reflections</h2>
+        <p>
+            As I reflect on my learning experience, I realize how much I have grown in understanding 
+            how to create and organize content using lists and tables. At first, it was a bit confusing 
+            to understand the proper structure and formatting for each. I often struggled with making sure 
+            my lists were properly nested and that my tables were aligned correctly. It took a lot of practice 
+            to get comfortable with using rows and columns effectively, especially when dealing with more complex data.
+        </p>
+        <p>
+            One thing I found particularly interesting and even surprising was how powerful lists and tables can 
+            be in making information easier to read and understand. For example, using lists helped me organize my
+             thoughts more clearly, while tables allowed me to display comparisons and structured information efficiently.
+            This made me reflect on how important layout and presentation are when designing a webpage. Some things I found 
+            most interesting include:
+        </p>
+        <ol>
+            <li>How lists make information easier to read</li>
+            <li>The importance of adding table headers</li>
+            <li>How formatting affects overall presentation</li>
+            
+        </ol>
+        <p>
+            Now, I feel confident in using lists and tables effectively. I can reflect on my progress and choose the right 
+            element for the right purpose. I’ve learned to plan my structure before writing any code and to stay consistent 
+            with formatting. Here are the main steps I now follow:
+        </p>
+        <ol>
+            <li>Reflect on the goal of the content</li>
+            <li>Choose whether a list or table fits best</li>
+            <li>Organize and format everything clearly and neatly</li>
+        </ol>
+
+        <h2>Statements</h2>
+        <ul class="statements-list">
+            <li>I love dancing.</li>
+            <li>I enjoy reading books.</li>
+            <li>I like the color pink.</li>
+        </ul>
+
+        <h3>Contact Me</h3>
+        <p id="email">Email: christineeboka@gmail.com</p>
+        <p id="phone">Phone: 07415239533</p>
+</body>
+</html>
